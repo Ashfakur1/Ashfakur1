@@ -16,11 +16,12 @@
 ## 🧑‍🔬 About Me
 
 - 🔬 I'm a **Materials Informatics researcher** — MSc (Glass & Ceramic Engineering) at **RUET**, working on **inverse design of ceramic tile compositions** using Machine Learning & Multi-Objective Optimization.
-- 🏭 **Engineer @ Akij Ceramics Ltd.** — tile surface design, color profiling (i1Pro), and collecting plant data (SCADA, shift logs, energy meters) to power real research.
+- 🏭 **Engineer @ Akij Ceramics Ltd.** — ceramic tiles design, color profiling (i1Pro) and converting plant data (SCADA, shift logs, energy meters) to real research.
 - 📚 **1 published paper** (Springer — *Integrating Materials and Manufacturing Innovation*), 1 under revision, 4 submitted manuscripts & 3 conference papers.
 - 🤖 I build tools that combine **ML, Bayesian Optimization, Monte Carlo Simulation & FEM (Abaqus)** to make factories smarter and greener.
 - 🌱 Current focus: **Physics-Informed Neural Networks (PINN)**, **Data-Driven Quality Engineering** & **Circular Economy** in manufacturing.
-- 📍 Based in Bangladesh · 🎯 Goal: Physics + Data + Industry → Sustainable Manufacturing
+- 🗣️ Languages: **Bengali** (Native) · **English** (Professional)
+- 📍 Based in Jhenaidah, Bangladesh · 🎯 Goal: Physics + Data + Industry → Sustainable Manufacturing
 
 <!-- ================= RESEARCH INTERESTS ================= -->
 ## 🎯 Research Interests
@@ -99,8 +100,8 @@
 
 **📨 Submitted**
 - *Changing Factory Working Hours Only Where It Saves Money.* — **Flexible Services and Manufacturing Journal, Springer**
-- *The Unseen Circularity of Formal Manufacturing in the Global South Factory.* — **EJSICE**
-- *Audit First, Transfer Later in Corrosion-Fatigue S–N Prediction.* — **IJSI**
+- *The Unseen Circularity of Formal Manufacturing in the Global South Factory.* — **European Journal of Social Impact and Circular Economy**
+- *Audit First, Transfer Later in Corrosion-Fatigue S–N Prediction.* — **International Journal of Structural Integrity**
 - *A Practical Decision Method to Prevent Unprofitable Waste Heat Recovery Investments.* — **Energy for Sustainable Development, Elsevier**
 
 **🎤 Conference** — ICMIME 2026 (RUET) · ICRPSET-2026 (University of Rajshahi) — 3 accepted papers on dispatch policies, data readiness & simulation-first screening.
@@ -135,6 +136,9 @@
   </a>
   <a href="mailto:ashfakursalehin154@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://wa.me/8801521244213">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
   </a>
   <a href="https://orcid.org/0009-0008-8000-4162">
     <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/>
